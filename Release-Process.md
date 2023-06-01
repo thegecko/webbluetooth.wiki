@@ -25,7 +25,7 @@ yarn build:all
 
 ## Changelog
 
-Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHANGELOG.md) to reflect all changes in this release.
+Update the [CHANGELOG file](https://github.com/thegecko/webbluetooth/blob/master/CHANGELOG.md) to reflect all changes in this release.
 
 Amend the commit and add the updates.
 
