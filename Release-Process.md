@@ -54,6 +54,7 @@ When a tag is pushed, the GH actions system will automatically create prebuildif
 Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/thegecko/webbluetooth#testing))
 
 ```bash
+yarn install
 yarn test
 ```
 
