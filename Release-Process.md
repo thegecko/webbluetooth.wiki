@@ -49,13 +49,6 @@ git push --atomic origin master <tagname>
 
 When a tag is pushed, the GH actions system will automatically create prebuildify binaries for the [release](https://github.com/thegecko/webbluetooth/releases)
 
-Once the [Github action](https://github.com/thegecko/webbluetooth/actions) has completed, download these binaries by running:
-
-```bash
-rm -rf prebuilds build
-yarn prebuild-download
-```
-
 ## Test
 
 Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/thegecko/webbluetooth#testing))
