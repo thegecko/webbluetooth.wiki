@@ -40,7 +40,7 @@ git push --tags
 
 ## Prebuilds
 
-When a tag is pushed, the GH actions system will automatically create prebuildify binaries for the [release](https://github.com/thegecko/webbluetooth/releases)
+When a tag is pushed, the [GH actions](https://github.com/thegecko/webbluetooth/actions) system will automatically create prebuildify binaries for the [release](https://github.com/thegecko/webbluetooth/releases).
 
 ## Test
 
