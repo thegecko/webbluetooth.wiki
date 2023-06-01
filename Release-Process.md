@@ -8,7 +8,7 @@ git submodule update --init
 
 ## Version
 
-Bump the `package.json` version number as appropriate either manually `v<M.M.P>` or using:
+Bump the `package.json` version number as appropriate using:
 
 ```
 npm version <major|minor|patch>
@@ -25,7 +25,9 @@ yarn build:all
 
 ## Changelog
 
-Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHANGELOG.md) to reflect all changes in this release
+Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHANGELOG.md) to reflect all changes in this release.
+
+Amend the commit and add the updates.
 
 ## Commit
 
@@ -33,16 +35,13 @@ Ensure all local changes are staged and committed (and not pushed) to the main b
 
 Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5) for the message.
 
-## Tag & Push
+## Push
 
 If you didn't use `npm version`, tag the source using the version with a `v` prefix as above for the tagname:
 
 ```bash
-git tag <tagname>
-```
-
-```bash
-git push --atomic origin master <tagname>
+git push
+git push --tags
 ```
 
 ## Prebuilds
