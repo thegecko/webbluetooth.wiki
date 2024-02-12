@@ -31,7 +31,7 @@ Amend the commit and add the updates.
 
 ## Push
 
-If you didn't use `npm version`, tag the source using the version with a `v` prefix as above for the tagname:
+If you didn't use `npm version`, tag the source using the version with a `v` prefix as above for the tagname and then:
 
 ```bash
 git push
