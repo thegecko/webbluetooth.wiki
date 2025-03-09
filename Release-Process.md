@@ -61,8 +61,6 @@ yarn prebuild-download
 Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/thegecko/webbluetooth#testing))
 
 ```bash
-rm -rf build
-yarn install
 yarn test
 ```
 
