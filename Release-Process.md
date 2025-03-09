@@ -1,7 +1,7 @@
 ## Checkout the main branch
 
 ```bash
-git checkout master
+git checkout main
 git pull
 git submodule update --init
 ```
