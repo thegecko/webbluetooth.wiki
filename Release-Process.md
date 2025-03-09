@@ -8,7 +8,7 @@ git submodule update --init
 
 ## Version
 
-Bump the `package.json` version number as appropriate using:
+Bump the `package.json` version number as appropriate either manually `v<M.M.P>` or using:
 
 ```
 npm version <major|minor|patch>
@@ -25,22 +25,36 @@ yarn build:all
 
 ## Changelog
 
-Update the [CHANGELOG file](https://github.com/thegecko/webbluetooth/blob/master/CHANGELOG.md) to reflect all changes in this release.
+Update the [CHANGELOG file](https://github.com/thegecko/webbluetooth/blob/main/CHANGELOG.md) to reflect all changes in this release.
 
-Amend the commit and add the updates.
+## Commit
 
-## Push
+Ensure all local changes are staged and committed (and not pushed) to the main branch (if using `npm version`, amend the commit).
 
-If you didn't use `npm version`, tag the source using the version with a `v` prefix as above for the tagname and then:
+Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5) for the message.
+
+## Tag & Push
+
+If you didn't use `npm version`, tag the source using the version with a `v` prefix as above for the tagname:
 
 ```bash
-git push
-git push --tags
+git tag <tagname>
+```
+
+```bash
+git push --atomic origin main <tagname>
 ```
 
 ## Prebuilds
 
-When a tag is pushed, the [GH actions](https://github.com/thegecko/webbluetooth/actions) system will automatically create prebuildify binaries for the [release](https://github.com/thegecko/webbluetooth/releases).
+When a tag is pushed, the GH actions system will automatically create prebuild binaries for the [release](https://github.com/thegecko/webbluetooth/releases)
+
+Once the [Github action](https://github.com/thegecko/webbluetooth/actions) has completed, download these binaries by running:
+
+```bash
+rm -rf prebuilds build
+yarn prebuild-download
+```
 
 ## Test
 
