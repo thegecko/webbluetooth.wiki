@@ -72,8 +72,8 @@ To undertake a normal (latest) npm publish run:
 npm publish
 ```
 
-To specify a tag (e.g, testing, alpha) use:
+To specify a tag (e.g, mit, testing, alpha) use:
 
 ```bash
-npm publish --tag alpha
+npm publish --tag mit
 ```
