@@ -20,6 +20,7 @@ Build the package locally and audit any dependencies to produce an up-to-date `y
 
 ```bash
 yarn clean
+yarn
 yarn build:all
 ```
 
