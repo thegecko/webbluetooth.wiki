@@ -78,3 +78,9 @@ To specify a tag (e.g, mit, testing, alpha) use:
 ```bash
 npm publish --tag mit
 ```
+
+To add a tag (e.g. mit, gplv3) use:
+
+```bash
+npm dist-tag add webbluetooth@<vX.X.X> mit
+```
