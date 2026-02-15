@@ -43,7 +43,7 @@ git tag <tagname>
 ```
 
 ```bash
-git push --atomic origin main <tagname>
+git push --atomic origin <branch> <tagname>
 ```
 
 ## Prebuilds
